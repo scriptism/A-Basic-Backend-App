@@ -12,7 +12,6 @@ A simple Express.js server with SQLite database for form handling.
    git clone https://github.com/scriptism/A-Basic-Backend-App.git
    cd server_cursor
    ```
-
 2. **Install dependencies**
    ```bash
    npm install
