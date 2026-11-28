@@ -20,7 +20,6 @@ A simple Express.js server with SQLite database for form handling.
    ```bash
    node index.js
    ```
-
 4. **Access the application**
    - Form: http://localhost:3000/form.html
    - Users data: http://localhost:3000/users
